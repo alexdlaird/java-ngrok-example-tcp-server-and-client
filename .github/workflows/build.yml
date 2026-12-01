@@ -31,7 +31,7 @@ jobs:
         uses: actions/setup-java@v5
         with:
           java-version: "11"
-          distribution: adopt
+          distribution: zulu
       - name: Build
         run: make build
       - name: Test
